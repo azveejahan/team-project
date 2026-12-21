@@ -1,0 +1,2 @@
+coffee 150
+  tea 50
