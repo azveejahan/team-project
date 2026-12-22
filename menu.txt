@@ -3,3 +3,7 @@ Restaurant Menu
 Burger: 200
 Pizza : 500
 Pasta : 300
+Sandwich : 150
+Fried Rice : 220
+Noodles : 180
+Chicken Fry :250
