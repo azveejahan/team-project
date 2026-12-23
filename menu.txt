@@ -1,10 +1,15 @@
 Restaurant Menu
 
 Burger: 250
+<<<<<<< HEAD
 Pizza : 550
 Pasta : 300
 Sandwich : 250
 Sandwich : 50
+=======
+Pizza : 500
+Pasta : 300
+>>>>>>> origin/main
 Sandwich : 180
 Fried Rice : 220
 Noodles : 180
