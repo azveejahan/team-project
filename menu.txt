@@ -1,12 +1,11 @@
 Restaurant Menu
 
-Burger: 200
+Burger: 250
 Pizza : 550
 Pasta : 300
-
 Sandwich : 250
-=======
 Sandwich : 50
+Sandwich : 180
 Fried Rice : 220
 Noodles : 180
 Chicken Fry :250
